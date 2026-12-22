@@ -4,7 +4,8 @@ from datetime import datetime, timezone, timedelta
 ids=set()
 import re
 for l in open('canales-ids.txt'): ids.add(l.strip())
-data=urllib.request.urlopen('https://www.tdtchannels.com/epg/TV.xml.gz',timeout=60).read()
+req=urllib.request.Request('https://www.tdtchannels.com/epg/TV.xml.gz',headers={'User-Agent':'Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1','Accept':'*/*'})
+data=urllib.request.urlopen(req,timeout=60).read()
 root=ET.fromstring(gzip.decompress(data))
 canales={}
 for p in root.iter('programme'):
