@@ -1,0 +1,1458 @@
+[
+ {
+  "name": "1+1 Ucrania",
+  "group": "Int. Europa",
+  "logo": "https://graph.facebook.com/1plus1.ua/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCVEaAWKfv7fE1c-ZuBs7TKQ"
+ },
+ {
+  "name": "11 TV Cantabria",
+  "group": "Cantabria",
+  "logo": "https://graph.facebook.com/11TvCantabria/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCuPHaVBv7cd-wWx3ztpALQw"
+ },
+ {
+  "name": "22TV Televisió de Solsona",
+  "group": "Cataluña",
+  "logo": "https://yt3.ggpht.com/ovQWWhA18AZmmjp34yMreDiMViVWDNDV4goBCru2tkA0_MClFvT-j63WIKKooNwotM9ZAlri=s200",
+  "id": "",
+  "tipo": "twitch",
+  "url": "22tv_celsona"
+ },
+ {
+  "name": "24h Chile",
+  "group": "Int. América",
+  "logo": "https://graph.facebook.com/24horas.cl/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCTXNz3gjAypWp3EhlIATEJQ"
+ },
+ {
+  "name": "987 TV",
+  "group": "Castilla y León",
+  "logo": "https://graph.facebook.com/987tv/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UC41bdA6AiwEb34_S7KcMHOw"
+ },
+ {
+  "name": "A24 Argentina",
+  "group": "Int. América",
+  "logo": "https://graph.facebook.com/A24com/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCR9120YBAqMfntqgRTKmkjQ"
+ },
+ {
+  "name": "Abadia de Montserrat España",
+  "group": "Religiosos",
+  "logo": "https://graph.facebook.com/AbadiaMontserrat/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCFrlaCzXVVlK_eiVNvYoezA"
+ },
+ {
+  "name": "ABC News USA",
+  "group": "Int. América",
+  "logo": "https://graph.facebook.com/ABCNews/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCBi2mrWuNuyYy4gbM6fU18Q"
+ },
+ {
+  "name": "AfricaNews",
+  "group": "Int. África",
+  "logo": "https://graph.facebook.com/africanews.channel/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UC1_E8NeF5QHY2dtdLRBCCLA"
+ },
+ {
+  "name": "Agencia EFE",
+  "group": "Informativos",
+  "logo": "https://graph.facebook.com/AgenciaEFEnoticias/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCvJS-YNyaWyOucx8bGrHVvw"
+ },
+ {
+  "name": "Altoaragón Televisión",
+  "group": "Aragón",
+  "logo": "https://graph.facebook.com/AltoaragonTV/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCZr6G49BImhh_ltJD2rF6rw"
+ },
+ {
+  "name": "América TV Argentina",
+  "group": "Int. América",
+  "logo": "https://graph.facebook.com/AmericaTV/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UC6NVDkuzY2exMOVFw4i9oHw"
+ },
+ {
+  "name": "Antena Aragón",
+  "group": "Aragón",
+  "logo": "https://yt3.ggpht.com/ytc/AL5GRJWC1oJVC1hgcGBN1OHnroVVoe_pcgLvGJWvOA8aGQ=s200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCk4-yZ_grYVb2N4ZcAnCApA"
+ },
+ {
+  "name": "Ary News Pakistán",
+  "group": "Int. Asia",
+  "logo": "https://graph.facebook.com/arynewsasia/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCMmpLL2ucRHAXbNHiCPyIyg"
+ },
+ {
+  "name": "Asamblea de Extremadura",
+  "group": "Extremadura",
+  "logo": "https://graph.facebook.com/AsambleaExtremadura/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCDRei0Imqv9iV8mHQdYwGdQ"
+ },
+ {
+  "name": "Asamblea de Madrid",
+  "group": "C. de Madrid",
+  "logo": "https://graph.facebook.com/asambleamadrid/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCqACQgeFG_-PmQCn3tdAFpg"
+ },
+ {
+  "name": "Asamblea Regional de Murcia",
+  "group": "R. de Murcia",
+  "logo": "https://graph.facebook.com/asambleamurcia/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCGWt3Hunyq2i8Qso_de8x5g"
+ },
+ {
+  "name": "Auria TV",
+  "group": "Galicia",
+  "logo": "https://yt3.ggpht.com/a-/AAuE7mBbJ5XfzqqDgg1IkOk23GJ6JZntYZtYT-n1CA=s200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UC4xDk-vc3i4CB45U7_wmm5g"
+ },
+ {
+  "name": "AuronPlay",
+  "group": "Streaming",
+  "logo": "https://yt3.googleusercontent.com/ytc/AL5GRJUPEKR92FAWkKk7XniD6J5Zdy5b-BH0u02P5LDAMw=s200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCyQqzYXQBUWgBTn4pw_fFSQ"
+ },
+ {
+  "name": "Axarquía TV",
+  "group": "Andalucía",
+  "logo": "https://graph.facebook.com/AxarquiaTV/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UC0N3U1saaQQWMt2rRPbU0DQ"
+ },
+ {
+  "name": "Barça Play",
+  "group": "Deportivos",
+  "logo": "https://graph.facebook.com/fcbarcelona/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UC14UlmYlSNiQCBe9Eookf_A"
+ },
+ {
+  "name": "Beautiful Piano Music",
+  "group": "Musicales",
+  "logo": "https://graph.facebook.com/SoothingRelaxation/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCjzHeG1KWoonmf9d5KBvSiw"
+ },
+ {
+  "name": "Betis TV",
+  "group": "Deportivos",
+  "logo": "https://graph.facebook.com/realbetisbalompie/picture?width=200&height=200",
+  "id": "Betis.TV",
+  "tipo": "hls",
+  "url": "https://betistv-live.flumotion.com/amIKPhPFcG88HBZ85cpsVg/1797551083/betistv/live_all/playlist.m3u8"
+ },
+ {
+  "name": "Bluey",
+  "group": "Infantiles",
+  "logo": "https://graph.facebook.com/OfficialBlueyTV/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCYvpkMpzo1S_rmcj2Axmbig"
+ },
+ {
+  "name": "C5N Argentina",
+  "group": "Int. América",
+  "logo": "https://graph.facebook.com/C5N.Noticias/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCFgk2Q2mVO1BklRQhSv6p0w"
+ },
+ {
+  "name": "Cadena SER",
+  "group": "Informativos",
+  "logo": "https://graph.facebook.com/cadenaser/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCQ2Fej5pr1ipVeBWTX8Sc_Q"
+ },
+ {
+  "name": "Café del Mar Ibiza España",
+  "group": "Musicales",
+  "logo": "https://graph.facebook.com/cafedelmaribizaofficialpage/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCha0QKR45iw7FCUQ3-1PnhQ"
+ },
+ {
+  "name": "Canal 10",
+  "group": "Canarias",
+  "logo": "https://graph.facebook.com/Canal10Television/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCZgWIlWSqybW55cDgi8rL1A"
+ },
+ {
+  "name": "Canal 25 Barbastro TV",
+  "group": "Aragón",
+  "logo": "https://graph.facebook.com/tvbarbastro/picture?width=200&height=200",
+  "id": "",
+  "tipo": "hls",
+  "url": "https://limited49.todostreaming.es/live/tvbarbastro-livestream.m3u8"
+ },
+ {
+  "name": "Canal 54",
+  "group": "Castilla y León",
+  "logo": "https://graph.facebook.com/Canal54Burgos/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCUe08XE2qatlrBclUWTr81Q"
+ },
+ {
+  "name": "Canal 6 Totana",
+  "group": "R. de Murcia",
+  "logo": "https://graph.facebook.com/TotanaWeb/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCO_V53zJvyne-sroV8RzU2A"
+ },
+ {
+  "name": "Canal 7 Argentina",
+  "group": "Int. América",
+  "logo": "https://graph.facebook.com/Canal7Ok/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCs231K71Bnu5295_x0MB5Pg"
+ },
+ {
+  "name": "Canal 9 Soria",
+  "group": "Castilla y León",
+  "logo": "https://yt3.googleusercontent.com/bzfZTJFvCaU6Y2POjGx53sbw30F6AlrQnpiledpjZtw-F_xyBcTOgyhZ-AgrP6rrVG6qlhrsE38=s200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCFVCLjf8lpfU_pEBu_aeEHA"
+ },
+ {
+  "name": "Canal Red",
+  "group": "C. de Madrid",
+  "logo": "https://graph.facebook.com/canalredtelevision/picture?width=200&height=200",
+  "id": "CanalRed.TV",
+  "tipo": "youtube",
+  "url": "UCky112obBMG68Nw5MrSNNPA"
+ },
+ {
+  "name": "Cantabria TV",
+  "group": "Cantabria",
+  "logo": "https://pbs.twimg.com/profile_images/1494734877052264451/fAII0mh7_200x200.jpg",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UC0sXB5ZoIoXWvqdizegaifg"
+ },
+ {
+  "name": "Carrusel Deportivo SER",
+  "group": "Deportivos",
+  "logo": "https://graph.facebook.com/carruseldeportivo/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCTapFcyNk2zzc7LnPUjNNQA"
+ },
+ {
+  "name": "Cartoon Network Latino",
+  "group": "Infantiles",
+  "logo": "https://graph.facebook.com/cartoonnetwork/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCQySZQ6rrgJXRuonMwIIGMA"
+ },
+ {
+  "name": "Channels TV Nigeria",
+  "group": "Int. África",
+  "logo": "https://graph.facebook.com/channelsforum/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCEXGDNclvmg6RW0vipJYsTQ"
+ },
+ {
+  "name": "Chillhop Music",
+  "group": "Musicales",
+  "logo": "https://yt3.googleusercontent.com/v8reVXm00qDDniedUMk1nNVBt5ykecsy8qByQmsPmVl1xh9ZlgiGnGQAH72h0gKKcygFWjHcgEw=s200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCOxqgCwgOqC2lMqC5PYz_Dg"
+ },
+ {
+  "name": "Chung T'ien CTI News Taiwán",
+  "group": "Int. Asia",
+  "logo": "https://graph.facebook.com/52news/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UC5l1Yto5oOIgRXlI4p4VKbw"
+ },
+ {
+  "name": "Citytv Colombia",
+  "group": "Int. América",
+  "logo": "https://graph.facebook.com/citytv.com.co/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCv5Oy_TJFvGKXjeNzzJE_PQ"
+ },
+ {
+  "name": "Ciudad Real TV",
+  "group": "Castilla-La Mancha",
+  "logo": "https://graph.facebook.com/1765736930414544/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCNxFBlUBOaI3iQW37T3hFww"
+ },
+ {
+  "name": "Classic Mr Bean",
+  "group": "Int. Otros",
+  "logo": "https://graph.facebook.com/mrbeanclassics/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCEwIUtFBhaI2L2PuKv0KL2g"
+ },
+ {
+  "name": "CNN Brasil",
+  "group": "Int. América",
+  "logo": "https://graph.facebook.com/cnnbrasil/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCvdwhh_fDyWccR42-rReZLw"
+ },
+ {
+  "name": "Cofradías 24h",
+  "group": "Andalucía",
+  "logo": "https://yt3.ggpht.com/eM_41EMbfLT9omch7MIGSlwg71gjSrsrPpS7TuBlFjYXLrC5pIIx8zx9SJ0q2Gvf2Gj3nblYFAw=s200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCv5WgSisSDgI90g8-E5rU7Q"
+ },
+ {
+  "name": "College Music",
+  "group": "Musicales",
+  "logo": "https://graph.facebook.com/collegemusic/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCWzZ5TIGoZ6o-KtbGCyhnhg"
+ },
+ {
+  "name": "Cortes de Aragón",
+  "group": "Aragón",
+  "logo": "https://graph.facebook.com/cortesdearagon/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCyBXbc0UicHRPJLmHppjpgQ"
+ },
+ {
+  "name": "Cortes de Castilla-La Mancha",
+  "group": "Castilla-La Mancha",
+  "logo": "https://graph.facebook.com/cortesclm/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCnv_UB9qXkE8YWpDOp6_p2g"
+ },
+ {
+  "name": "Cristinini",
+  "group": "Streaming",
+  "logo": "https://yt3.googleusercontent.com/ytc/AL5GRJW0v2dloqL3xrStQYfxTrMUH_fD9IJhJ3SdpAzgFw=s200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCCuNpAi5cNF4x-hcW2qawhw"
+ },
+ {
+  "name": "Crónica TV Argentina",
+  "group": "Int. América",
+  "logo": "https://graph.facebook.com/cronicatelevision/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCT7KFGv6s2a-rh2Jq8ZdM1g"
+ },
+ {
+  "name": "Disney Channel",
+  "group": "Infantiles",
+  "logo": "https://graph.facebook.com/DisneyChannelES/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCayRpbmAiiuU50OpDPVSjwA"
+ },
+ {
+  "name": "EBC News Taiwán",
+  "group": "Int. Asia",
+  "logo": "https://graph.facebook.com/news.ebc/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCR3asjvr_WAaxwJYEDV_Bfw"
+ },
+ {
+  "name": "El 10 del Barça",
+  "group": "Deportivos",
+  "logo": "https://yt3.ggpht.com/TN6JuWH7_2QEyEgz81uzWfxjD4ZKqxGZhIPhJqa1lB1QwzXzKn6Fh9f_REUq-2oDElrZCZcYDw=s200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UC4eDUzl7Ik9TlkltsqCXvDA"
+ },
+ {
+  "name": "El Chiringuito Inside",
+  "group": "Deportivos",
+  "logo": "https://graph.facebook.com/ElChiringuitoTV/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCznSLkPhcORf0JhonB7Aegg"
+ },
+ {
+  "name": "El Debate",
+  "group": "Informativos",
+  "logo": "https://graph.facebook.com/eldebatecom/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UC8FOhz3iXhF1iqqzAFfBjmA"
+ },
+ {
+  "name": "El Faro",
+  "group": "Ceuta",
+  "logo": "https://graph.facebook.com/ElFarodeCeuta/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCJkirQzX68T-DiLB4-YP-TA"
+ },
+ {
+  "name": "El Larguero SER",
+  "group": "Deportivos",
+  "logo": "https://graph.facebook.com/ellarguero/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UC2BfAWhbAsmPnXHpWYKR7aQ"
+ },
+ {
+  "name": "El Mundo",
+  "group": "Informativos",
+  "logo": "https://graph.facebook.com/elmundo/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCGXbLrVe8vnkiFv7q2vYv3w"
+ },
+ {
+  "name": "El Nueve Argentina",
+  "group": "Int. América",
+  "logo": "https://graph.facebook.com/Canal9TV/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCUT4NmGqjrVpKf2JyiS_bbA"
+ },
+ {
+  "name": "El Partidazo de COPE",
+  "group": "Deportivos",
+  "logo": "https://graph.facebook.com/elpartidazodecope/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UC3w4rq4MqM3hPcbBdnxd_2A"
+ },
+ {
+  "name": "El Sótano Club (Ten)",
+  "group": "Eventuales",
+  "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVuikonJt455AwOA15xtXQs2-vxyDEcLzr-iR85njJOnfEIXtDrvFgnYY",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCX_GBaJP8CtYdI8-lH2VrJA"
+ },
+ {
+  "name": "ElevenTV",
+  "group": "Deportivos",
+  "logo": "https://yt3.googleusercontent.com/X0bGxD-L9n15kflOHVOKwub0JtwK7blNF8V56Jag09rQ5W1SV4QsTIfy_APiUdAMRCx_9iopaw=s200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCg3k7fq0Gy0mLpMb2nlQGQQ"
+ },
+ {
+  "name": "elxokas",
+  "group": "Streaming",
+  "logo": "https://yt3.googleusercontent.com/ytc/AL5GRJWZJXM8TB4P4cdyZdxF5B4tQFHCyzBZwOoxEwdM1A=s200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UC9c4rND1mNP-XrWQjbFxp8g"
+ },
+ {
+  "name": "Enguera TV",
+  "group": "C. Valenciana",
+  "logo": "https://graph.facebook.com/engueratelevision/picture?width=200&height=200",
+  "id": "",
+  "tipo": "twitch",
+  "url": "engueratv"
+ },
+ {
+  "name": "Euronews Internacional",
+  "group": "Int. Europa",
+  "logo": "https://graph.facebook.com/es.euronews/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCSrZ3UV4jOidv8ppoVuvW9Q"
+ },
+ {
+  "name": "Eurovision Song Contest",
+  "group": "Musicales",
+  "logo": "https://graph.facebook.com/EurovisionSongContest/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCRpjHHu8ivVWs73uxHlWwFA"
+ },
+ {
+  "name": "Excélsior México",
+  "group": "Int. América",
+  "logo": "https://graph.facebook.com/ExcelsiorMex/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCevif8Yk47cJKrq4-0EmwIA"
+ },
+ {
+  "name": "Express News Pakistán",
+  "group": "Int. Asia",
+  "logo": "https://graph.facebook.com/expressnewspk/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCTur7oM6mLL0rM2k0znuZpQ"
+ },
+ {
+  "name": "FedHielo TV",
+  "group": "Deportivos",
+  "logo": "https://graph.facebook.com/fedhielo/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCuys7LUNfFcwwToSG3yMocw"
+ },
+ {
+  "name": "FIBA3x3",
+  "group": "Deportivos Int.",
+  "logo": "https://graph.facebook.com/FIBA3x3/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UC7LpyJP5fupiJu2CdzRQheg"
+ },
+ {
+  "name": "France 24 Francia",
+  "group": "Int. Europa",
+  "logo": "https://graph.facebook.com/FRANCE24/picture?width=200&height=200",
+  "id": "France24.TV",
+  "tipo": "youtube",
+  "url": "UCUdOoVWuWmgo1wByzcsyKDQ"
+ },
+ {
+  "name": "franceinfo: Francia",
+  "group": "Int. Europa",
+  "logo": "https://pbs.twimg.com/profile_images/1019886363515211776/D2TBSqHw_200x200.jpg",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCO6K_kkdP-lnSCiO3tPx7WA"
+ },
+ {
+  "name": "Generalitat Valenciana",
+  "group": "C. Valenciana",
+  "logo": "https://graph.facebook.com/generalitatvalenciana/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UC7K6JEaXU--Ky356DgE1m-Q"
+ },
+ {
+  "name": "Geo News Pakistán",
+  "group": "Int. Asia",
+  "logo": "https://graph.facebook.com/GeoUrduDotTv/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UC_vt34wimdCzdkrzVejwX9g"
+ },
+ {
+  "name": "Gerard Romero",
+  "group": "Streaming",
+  "logo": "https://yt3.ggpht.com/1jxaHxZeE4bS01S1wGdRpkR_4vPpvstqTPUoViCqZ5W6jO7HF0eBR_nkBjzGCAy65fO-sggX=s200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UC0Cbaofl1u2ZSCUjZ9yy-wg"
+ },
+ {
+  "name": "Gobierno de Aragón",
+  "group": "Aragón",
+  "logo": "https://graph.facebook.com/GobAragon/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCEIuOP1ex5JjB4JhtJ4Sbjg"
+ },
+ {
+  "name": "Gobierno de Canarias",
+  "group": "Canarias",
+  "logo": "https://graph.facebook.com/PRES.Gobcan/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCOfVTY15POTQM37WNlHRCgQ"
+ },
+ {
+  "name": "Gobierno de Cantabria",
+  "group": "Cantabria",
+  "logo": "https://graph.facebook.com/gobcantabria/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCyzBoaIJN13fi2b4yDKes5A"
+ },
+ {
+  "name": "Gobierno de la Comunidad de Madrid",
+  "group": "C. de Madrid",
+  "logo": "https://graph.facebook.com/ComunidadMadrid/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCTS_hF6ho1Vsjz7266Qik2w"
+ },
+ {
+  "name": "Gobierno de La Rioja",
+  "group": "La Rioja",
+  "logo": "https://graph.facebook.com/lariojaorg/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCm0tq4vpa3bWZCr5sgiA6rQ"
+ },
+ {
+  "name": "Gobierno de Navarra",
+  "group": "C. Foral de Navarra",
+  "logo": "https://graph.facebook.com/GobiernoNavarra/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCBeUe-p0YNNP0trYcC3EKJg"
+ },
+ {
+  "name": "Gobierno del Principado de Asturias",
+  "group": "P. de Asturias",
+  "logo": "https://graph.facebook.com/gobiernodeasturias/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCyssDZ4splBnG9_jD-FOpFA"
+ },
+ {
+  "name": "Govern de la Generalitat de Catalunya",
+  "group": "Cataluña",
+  "logo": "https://graph.facebook.com/gencat/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCLaqEt7ZJeqFCI2WB6XLz8w"
+ },
+ {
+  "name": "Govern de les Illes Balears",
+  "group": "Illes Balears",
+  "logo": "https://graph.facebook.com/GovernIllesBalears/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCWq6paV7LGHW7YdR0kYLx_w"
+ },
+ {
+  "name": "GranCanariaTV.com",
+  "group": "Canarias",
+  "logo": "https://pbs.twimg.com/profile_images/1274358153921138695/yLxVSp3h_200x200.jpg",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCDdnBGLNmifjQqHjAA_DUrA"
+ },
+ {
+  "name": "Hermes TV",
+  "group": "Galicia",
+  "logo": "https://graph.facebook.com/491789551017784/picture?width=200&height=200",
+  "id": "",
+  "tipo": "twitch",
+  "url": "hermestelevisionvigo"
+ },
+ {
+  "name": "Huelva TV",
+  "group": "Andalucía",
+  "logo": "https://graph.facebook.com/huelvatv/picture?width=200&height=200",
+  "id": "HuelvaTV.TV",
+  "tipo": "hls",
+  "url": "https://directo.huelvatv.com/memfs/fea7d645-d064-45ca-ae1e-31e4fdde255c.m3u8"
+ },
+ {
+  "name": "IB3 Esports",
+  "group": "Deportivos",
+  "logo": "https://graph.facebook.com/EsportsIB3/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCOmWJETLyAlFrHkmccOQ-3w"
+ },
+ {
+  "name": "IB3 Global",
+  "group": "Illes Balears",
+  "logo": "https://graph.facebook.com/IB3org/picture?width=200&height=200",
+  "id": "IB3.TV",
+  "tipo": "youtube",
+  "url": "UCff_CBVJDTHP4wOHPjP5BMg"
+ },
+ {
+  "name": "Ibai",
+  "group": "Streaming",
+  "logo": "https://graph.facebook.com/realibai/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCaY_-ksFSQtTGk0y1HA_3YQ"
+ },
+ {
+  "name": "ICTV Ucrania",
+  "group": "Int. Europa",
+  "logo": "https://graph.facebook.com/ICTVchannel/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCG26bSkEjJc7SqGsxoHNnbA"
+ },
+ {
+  "name": "IlloJuan",
+  "group": "Streaming",
+  "logo": "https://yt3.ggpht.com/WjoCU8JYUqibZEkKfyyqqcJQuu_OVeabYAdg-DHoVoIKeHNF7_6yMuavIV4m3bqHS5fWPUMBsGc=s200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCKvoBRFqMNqvuSvFBiNadgw"
+ },
+ {
+  "name": "Infobae Argentina",
+  "group": "Int. América",
+  "logo": "https://graph.facebook.com/Infobae/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCvsU0EGXN7Su7MfNqcTGNHg"
+ },
+ {
+  "name": "Información TV",
+  "group": "C. Valenciana",
+  "logo": "https://graph.facebook.com/informaciontv.es/picture?width=200&height=200",
+  "id": "Informacion.TV",
+  "tipo": "twitch",
+  "url": "informaciontv"
+ },
+ {
+  "name": "Jerez TV",
+  "group": "Andalucía",
+  "logo": "https://graph.facebook.com/jerez.television/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCHVquS6wXQAsESO2bwZ7esw"
+ },
+ {
+  "name": "Joy News TV Ghana",
+  "group": "Int. África",
+  "logo": "https://graph.facebook.com/JoyNewsOnTV/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UChd1DEecCRlxaa0-hvPACCw"
+ },
+ {
+  "name": "JuanSGuarnizo",
+  "group": "Streaming",
+  "logo": "https://yt3.googleusercontent.com/ytc/AL5GRJXIHF_Oc2KsUnn62RutoClTgrWxcXXHfG6zwCnYjA=s200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCdvyCPDTkkfd4MwqD7ZkGgg"
+ },
+ {
+  "name": "Junior Eurovision Song Contest",
+  "group": "Musicales",
+  "logo": "https://graph.facebook.com/junioreurovision/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UC-lkYjunAyfultKGuRJz6HQ"
+ },
+ {
+  "name": "Junta de Andalucía",
+  "group": "Andalucía",
+  "logo": "https://graph.facebook.com/AndaluciaJunta/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCTuxa7i4GXpGSsXC_N3s0KQ"
+ },
+ {
+  "name": "Junta de Extremadura",
+  "group": "Extremadura",
+  "logo": "https://graph.facebook.com/JuntaDeExtremadura/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCjFp79A_UFcx01_4N0gwoSg"
+ },
+ {
+  "name": "KBS World Corea del Sur",
+  "group": "Int. Asia",
+  "logo": "https://graph.facebook.com/KBSWORLD/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UC5BMQOsAB8hKUyHu9KI6yig"
+ },
+ {
+  "name": "knekro",
+  "group": "Streaming",
+  "logo": "https://yt3.googleusercontent.com/ytc/AIdro_njzAxPADBPZUY4IOKiewazHI399fwe5c6NkU8fEHOwZw=s200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UClgbqWyHWNnUQSesyIBmtgA"
+ },
+ {
+  "name": "La Moncloa",
+  "group": "Eventuales",
+  "logo": "https://graph.facebook.com/PalaciodelaMoncloa/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCzJtDQ9b_Uq1tA5W_tMiMUQ"
+ },
+ {
+  "name": "La Nación Argentina",
+  "group": "Int. América",
+  "logo": "https://graph.facebook.com/lanacion/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCba3hpU7EFBSk817y9qZkiA"
+ },
+ {
+  "name": "La Razón",
+  "group": "Informativos",
+  "logo": "https://graph.facebook.com/larazon.es/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UC4_KeNFWSKD1Ie1eYzrcvog"
+ },
+ {
+  "name": "La Séptima",
+  "group": "Generalistas",
+  "logo": "https://pbs.twimg.com/profile_images/2074450480743297024/UTvLXCSQ_200x200.jpg",
+  "id": "LaSeptima.TV",
+  "tipo": "youtube",
+  "url": "UCOCGPFW1UqPP9zdol7vEK1A"
+ },
+ {
+  "name": "La Vanguardia",
+  "group": "Informativos",
+  "logo": "https://graph.facebook.com/LaVanguardia/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UClLLRs_mFTsNT5U-DqTYAGg"
+ },
+ {
+  "name": "LEGO Friends",
+  "group": "Infantiles",
+  "logo": "https://pbs.twimg.com/profile_images/378800000257143498/6dbc45c353f641ef85ca51f75533a7e1_200x200.jpeg",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCP-Ng5SXUEt0VE-TXqRdL6g"
+ },
+ {
+  "name": "Levante TV",
+  "group": "C. Valenciana",
+  "logo": "https://graph.facebook.com/levantetv/picture?width=200&height=200",
+  "id": "Levante.TV",
+  "tipo": "twitch",
+  "url": "levante_tv"
+ },
+ {
+  "name": "Libertad Digital TV",
+  "group": "Informativos",
+  "logo": "https://graph.facebook.com/libertad.digital.tv/picture?width=200&height=200",
+  "id": "Libertad.TV",
+  "tipo": "youtube",
+  "url": "UCUS73_bjTYwBFAfXbvIjM8Q"
+ },
+ {
+  "name": "Little Baby Bum",
+  "group": "Infantiles",
+  "logo": "https://yt3.ggpht.com/a/AATXAJwn3r9U07S7ZOqoGZLUbuYHWiIqpE8xuLJsyg=s200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCHicabXz9rUMWLcdMqBtbxQ"
+ },
+ {
+  "name": "LoFi Hip-Hop Beats Music",
+  "group": "Musicales",
+  "logo": "https://pbs.twimg.com/profile_images/1155872804786466817/z1k1zxIi_200x200.jpg",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCsIg9WMfxjZZvwROleiVsQg"
+ },
+ {
+  "name": "LOLiTO FDEZ",
+  "group": "Streaming",
+  "logo": "https://yt3.ggpht.com/mKpJl4-mVy59lPn3X_gv1gfsufVK4yecUoW7_YAzgPMgNg04me10zA1q7B11A8Vw2dAxVY9E6A=s200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UC7QiWlK7a7RePg3krLeBK0w"
+ },
+ {
+  "name": "Lòria TV Andorra",
+  "group": "Int. Europa",
+  "logo": "https://graph.facebook.com/LoriaTV/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCCCnrECJpv84QKM4olodZOQ"
+ },
+ {
+  "name": "Masha y el Oso",
+  "group": "Infantiles",
+  "logo": "https://yt3.googleusercontent.com/gezE4GxPlSR2m2fQ16uL9qZKHhA8YXfHEOQ3-eLu8KadN55AzPSC9Z_ATsjesQBDrpuQXT_J1hY=s200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCuSo4gcgxJRf4Bzu43wwVyg"
+ },
+ {
+  "name": "Meganoticias Chile",
+  "group": "Int. América",
+  "logo": "https://graph.facebook.com/meganoticiascl/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCkccyEbqhhM3uKOI6Shm-4Q"
+ },
+ {
+  "name": "Meridiano Venezuela",
+  "group": "Deportivos Int.",
+  "logo": "https://graph.facebook.com/Meridiano.Dearmas/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCcYfZbinuodyF8rVkl4u7Lw"
+ },
+ {
+  "name": "Milenio México",
+  "group": "Int. América",
+  "logo": "https://graph.facebook.com/MilenioDiario/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCFxHplbcoJK9m70c4VyTIxg"
+ },
+ {
+  "name": "Mixwell",
+  "group": "Streaming",
+  "logo": "https://yt3.googleusercontent.com/veolbCFG2UsAiiq0SUFoz5dluY4wZ8rPHOwjtGB2ofWX-uWAkMr9UccYlAYfpEGO8OpkC9oHGA=s200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UClc-WtzXW7a9hn1tflskRoA"
+ },
+ {
+  "name": "Más Jerez",
+  "group": "Andalucía",
+  "logo": "https://graph.facebook.com/masjerez/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCOoSrqLzlo_S5yQK3OmFqWw"
+ },
+ {
+  "name": "N+ Univision USA",
+  "group": "Int. América",
+  "logo": "https://graph.facebook.com/nmasunivision/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UC32TdiIsh_5X8tKr_9rKQyA"
+ },
+ {
+  "name": "NBC News USA",
+  "group": "Int. América",
+  "logo": "https://graph.facebook.com/NBCNews/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCeY0bbntWzzVIaj2z3QigXg"
+ },
+ {
+  "name": "Nick Jr.",
+  "group": "Infantiles",
+  "logo": "https://pbs.twimg.com/profile_images/1682087222537756680/BCh_FNy8_200x200.jpg",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCaEb7kPgpldLuEzCRzFXsLw"
+ },
+ {
+  "name": "Noticias Caracol Colombia",
+  "group": "Int. América",
+  "logo": "https://graph.facebook.com/NoticiasCaracol/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UC2Xq2PK-got3Rtz9ZJ32hLQ"
+ },
+ {
+  "name": "Noticias Telemundo USA",
+  "group": "Int. América",
+  "logo": "https://graph.facebook.com/NoticiasTelemundo/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCRwA1NUcUnwsly35ikGhp0A"
+ },
+ {
+  "name": "NTN24 América",
+  "group": "Int. América",
+  "logo": "https://graph.facebook.com/NTN24/picture?width=200&height=200",
+  "id": "NTN24.TV",
+  "tipo": "youtube",
+  "url": "UCEJs1fTF3KszRJGxJY14VrA"
+ },
+ {
+  "name": "Okdiario",
+  "group": "Informativos",
+  "logo": "https://graph.facebook.com/okdiario/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCf6W-gNFClPt_XtQ6P44NTg"
+ },
+ {
+  "name": "Olympic Channel",
+  "group": "Deportivos Int.",
+  "logo": "https://graph.facebook.com/olympics/picture?width=200&height=200",
+  "id": "",
+  "tipo": "hls",
+  "url": "https://ocshls-2-olympicchannel.akamaized.net/ocshls/OCTV_1.m3u8"
+ },
+ {
+  "name": "Onda Cero",
+  "group": "Informativos",
+  "logo": "https://graph.facebook.com/ondacero/picture?width=200&height=200",
+  "id": "OndaCero.TV",
+  "tipo": "youtube",
+  "url": "UCPd-Lf5gQkAJD5XdTmT_GGA"
+ },
+ {
+  "name": "Parlament de les Illes Balears",
+  "group": "Illes Balears",
+  "logo": "https://pbs.twimg.com/profile_images/1628713790303879168/hOxkqhuJ_200x200.jpg",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCpLm25L3R1VVOQDFiSCCmDA"
+ },
+ {
+  "name": "Parlamento de Canarias",
+  "group": "Canarias",
+  "logo": "https://graph.facebook.com/parlamentodecanarias/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCv7xnuWoLWJNEXNWIGkP19g"
+ },
+ {
+  "name": "Parlamento de Cantabria",
+  "group": "Cantabria",
+  "logo": "https://graph.facebook.com/parlamentodecantabria/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCn3GTIMs_v8p2s4vVBG_8PA"
+ },
+ {
+  "name": "Pocoyó",
+  "group": "Infantiles",
+  "logo": "https://graph.facebook.com/pocoyo/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCnB5W_ZJgiDFnklejRGADxw"
+ },
+ {
+  "name": "Premier Padel",
+  "group": "Deportivos Int.",
+  "logo": "https://graph.facebook.com/premierpadel/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCK59dYVs3Wgwoe73nDTH6jw"
+ },
+ {
+  "name": "Pro Padel League",
+  "group": "Deportivos Int.",
+  "logo": "https://graph.facebook.com/propadelleague/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCvK0t9jkVJIZ78oHFVWxtgA"
+ },
+ {
+  "name": "Radio Evolución Burgos",
+  "group": "Castilla y León",
+  "logo": "https://graph.facebook.com/Radioevolucionburgos/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCkbtdVzHKDUYrxST0hewg4w"
+ },
+ {
+  "name": "Radio María España",
+  "group": "Religiosos",
+  "logo": "https://graph.facebook.com/RadioMariaSpa/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCbX1IDSwem3w0HfBP4F_BYw"
+ },
+ {
+  "name": "RCD Espanyol de Barcelona TV",
+  "group": "Deportivos",
+  "logo": "https://graph.facebook.com/RCDEspanyol/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UClywhnD01yUU5kO6OgAeHUQ"
+ },
+ {
+  "name": "RCD Mallorca TV",
+  "group": "Deportivos",
+  "logo": "https://graph.facebook.com/RCDMallorcaOficial/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCZ4KmAXw0xsSbTovdqB736A"
+ },
+ {
+  "name": "Real Federación Española de Balonmano",
+  "group": "Deportivos",
+  "logo": "https://graph.facebook.com/RFEBalonmano/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCqfo8pb53rSg1h0JOle7gcg"
+ },
+ {
+  "name": "Real Federación Española de Patinaje",
+  "group": "Deportivos",
+  "logo": "https://graph.facebook.com/FedPatinaje/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCN99QszVYYIYAWCQMmU1P8g"
+ },
+ {
+  "name": "Real Sociedad TV",
+  "group": "Deportivos",
+  "logo": "https://graph.facebook.com/RealSociedadFutbol/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCfeqewEKWQ8CXY8OiXoMxxw"
+ },
+ {
+  "name": "Record News Brasil",
+  "group": "Int. América",
+  "logo": "https://graph.facebook.com/recordnews/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCuiLR4p6wQ3xLEm15pEn1Xw"
+ },
+ {
+  "name": "Rede Massa Brasil",
+  "group": "Int. América",
+  "logo": "https://graph.facebook.com/RedeMassa/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCX0P-o4zRG7vkGl226MfRYg"
+ },
+ {
+  "name": "Replay",
+  "group": "Deportivos",
+  "logo": "https://pbs.twimg.com/profile_images/2104982255642800128/IRiUy9-D_200x200.jpg",
+  "id": "GOL.TV",
+  "tipo": "youtube",
+  "url": "UCM2DAYhfMPkGi7o6erYXiHg"
+ },
+ {
+  "name": "RTV Tarifa",
+  "group": "Andalucía",
+  "logo": "https://graph.facebook.com/RTVTARIFA/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCx5_sA41mFHsZio4umTH3Qw"
+ },
+ {
+  "name": "Rubius",
+  "group": "Streaming",
+  "logo": "https://yt3.googleusercontent.com/ytc/AL5GRJUK-iBPKMsn6Ql-CW7tnirEnh6GWrmRLpTG9OluyWA=s200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCXazgXDIYyWH-yXLAkcrFxw"
+ },
+ {
+  "name": "Ràdio Bocairent TV",
+  "group": "C. Valenciana",
+  "logo": "https://graph.facebook.com/radiobocairent/picture?width=200&height=200",
+  "id": "",
+  "tipo": "twitch",
+  "url": "radiobocairent"
+ },
+ {
+  "name": "SenTV Senegal",
+  "group": "Int. África",
+  "logo": "https://graph.facebook.com/sentvtelevision/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCKbMNmSR3KlI9v3xeInHEYA"
+ },
+ {
+  "name": "SET News Taiwán",
+  "group": "Int. Asia",
+  "logo": "https://graph.facebook.com/setnews/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UC2TuODJhC03pLgd6MpWP0iw"
+ },
+ {
+  "name": "Talking Tom and Friends",
+  "group": "Infantiles",
+  "logo": "https://yt3.ggpht.com/a/AATXAJwpm-5h1rjcPqno5uANZr75VhhCYKv4PS02gLUS0A=s200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCC9R-cxQeOpPhq2lAru0V8w"
+ },
+ {
+  "name": "TELE13 Chile",
+  "group": "Int. América",
+  "logo": "https://graph.facebook.com/teletrece/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCsRnhjcUCR78Q3Ud6OXCTNg"
+ },
+ {
+  "name": "Teleamazonas Ecuador",
+  "group": "Int. América",
+  "logo": "https://graph.facebook.com/TeleamazonasEcuador/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCCwRtme3lumNRQXMO2EvCvw"
+ },
+ {
+  "name": "Telefe Noticias Argentina",
+  "group": "Int. América",
+  "logo": "https://graph.facebook.com/telefe/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UChxGASjdNEYHhVKpl667Huw"
+ },
+ {
+  "name": "Telemadrid",
+  "group": "C. de Madrid",
+  "logo": "https://graph.facebook.com/telemadrid/picture?width=200&height=200",
+  "id": "Telemadrid.TV",
+  "tipo": "hls",
+  "url": "https://live.telemadrid.cross-media.es/6389770581112/eu-central-1/6416060453001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiajI5YjgyLmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjQxNjA2MDQ1MzAwMSIsImVobiI6ImxpdmUudGVsZW1hZHJpZC5jcm9zcy1tZWRpYS5lcyIsImlzcyI6ImJsaXZlLXBsYXliYWNrLXNvdXJjZS1hcGkiLCJzdWIiOiJwYXRobWFwdG9rZW4iLCJhdWQiOlsiNjQxNjA2MDQ1MzAwMSJdLCJqdGkiOiI2Mzg5NzcwNTgxMTEyIn0.kqriAMUkHT6m0V6wkCHJum_EUyL4PAi1zJMKlfmYHEU/playlist-hls.m3u8"
+ },
+ {
+  "name": "Telemadrid Internacional",
+  "group": "Int. Europa",
+  "logo": "https://graph.facebook.com/telemadrid/picture?width=200&height=200",
+  "id": "TeleMadridInt.TV",
+  "tipo": "youtube",
+  "url": "UCv2BcgqxHSrl2QQfIkjR5Eg"
+ },
+ {
+  "name": "Telemedina Canal 9",
+  "group": "Castilla y León",
+  "logo": "https://graph.facebook.com/telemedinacanal9/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UC6M4TvYHaFQ30IpVvjLVviw"
+ },
+ {
+  "name": "TeleQuivir",
+  "group": "Andalucía",
+  "logo": "https://graph.facebook.com/telequivirtv/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCW-d2GjwGd8AT5AU9LQBbeQ"
+ },
+ {
+  "name": "Teletica 7 Costa Rica",
+  "group": "Int. América",
+  "logo": "https://pbs.twimg.com/profile_images/1742933938627321857/UwOQ50-p_200x200.jpg",
+  "id": "",
+  "tipo": "hls",
+  "url": "https://bradmax.com/client/embed-player/b59f1251a85ff4698cc563884f1c44d3811476c2_14426?id=tv7v2&mediaUrl=https://cdn01.teletica.com/TeleticaLiveStream/Stream/playlist_dvr.m3u8"
+ },
+ {
+  "name": "Telécija",
+  "group": "Andalucía",
+  "logo": "https://graph.facebook.com/telecija.televisioncomarcal/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCt1NlIsb2Ld59S20rvAeihg"
+ },
+ {
+  "name": "Tevequatre TV",
+  "group": "C. Valenciana",
+  "logo": "https://pbs.twimg.com/profile_images/438700741801177088/MdnaVxtC_200x200.png",
+  "id": "",
+  "tipo": "twitch",
+  "url": "teve4televisionn"
+ },
+ {
+  "name": "The Good Life Radio",
+  "group": "Musicales",
+  "logo": "https://yt3.ggpht.com/a/AATXAJw_0O4Q7vmQvtqUOGDFHS3GQZaH2OKMnc3_1itvxg=s200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UChs0pSaEoNLV4mevBFGaoKA"
+ },
+ {
+  "name": "The K-POP Corea del Sur",
+  "group": "Musicales",
+  "logo": "https://pbs.twimg.com/profile_images/2122147677467271168/d5X_USZr_200x200.png",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCoRXPcv8XK5fAplLbk9PTww"
+ },
+ {
+  "name": "TheGrefg",
+  "group": "Streaming",
+  "logo": "https://pbs.twimg.com/profile_images/1763308910692184064/PD37Hou2_200x200.jpg",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCCEmjNPpJYhGDgaEqeeA4HA"
+ },
+ {
+  "name": "Tiempo de Juego COPE",
+  "group": "Deportivos",
+  "logo": "https://graph.facebook.com/tiempodejuego/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCMHb51gmuIuP8dVpsHr-uEw"
+ },
+ {
+  "name": "Times Now India",
+  "group": "Int. Asia",
+  "logo": "https://graph.facebook.com/Timesnow/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCckHqySbfy5FcPP6MD_S-Yg"
+ },
+ {
+  "name": "Todo Noticias Argentina",
+  "group": "Int. América",
+  "logo": "https://graph.facebook.com/todonoticias/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCj6PcyLvpnIRT_2W_mwa9Aw"
+ },
+ {
+  "name": "Tomorrowland TV",
+  "group": "Musicales",
+  "logo": "https://graph.facebook.com/tomorrowland/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCsN8M73DMWa8SPp5o_0IAQQ"
+ },
+ {
+  "name": "Trece Costa Rica",
+  "group": "Int. América",
+  "logo": "https://graph.facebook.com/canaltrececr/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UC71S1G67Z4Rm3H_PxNVrVjA"
+ },
+ {
+  "name": "TV Carmona",
+  "group": "Andalucía",
+  "logo": "https://graph.facebook.com/126011457417096/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCOBh4DaxY1mF1xewbA0MN2g"
+ },
+ {
+  "name": "TV Extremeña",
+  "group": "Extremadura",
+  "logo": "https://graph.facebook.com/TELEVISIONEXTREMENA/picture?width=200&height=200",
+  "id": "",
+  "tipo": "twitch",
+  "url": "tvextremena"
+ },
+ {
+  "name": "TV Sant Cugat",
+  "group": "Cataluña",
+  "logo": "https://graph.facebook.com/tvsantcugat/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCy6W49Dgdrut6lY5WKvS1fw"
+ },
+ {
+  "name": "TVBS News Taiwán",
+  "group": "Int. Asia",
+  "logo": "https://graph.facebook.com/tvbsfb/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UC5nwNW4KdC0SzrhF9BXEYOQ"
+ },
+ {
+  "name": "UNTV News & Rescue Filipinas",
+  "group": "Int. Asia",
+  "logo": "https://graph.facebook.com/UNTVNewsRescue/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UC3XaG-7UVi2vD8ZZEMNnnpw"
+ },
+ {
+  "name": "Vatican News",
+  "group": "Religiosos",
+  "logo": "https://graph.facebook.com/vaticannews.es/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCnB5vfb9FMMNTnC6-kAT3fQ"
+ },
+ {
+  "name": "Venezolana de Televisión Venezuela",
+  "group": "Int. América",
+  "logo": "https://graph.facebook.com/VTVtuCanal/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UC_8sCVycu3FXidPNoZwOHqA"
+ },
+ {
+  "name": "Visión 6 TV",
+  "group": "Castilla-La Mancha",
+  "logo": "https://graph.facebook.com/104927246235553/picture?width=200&height=200",
+  "id": "Vision6.TV",
+  "tipo": "hls",
+  "url": "https://streaming.proceso.info:8888/vision6-web/stream.m3u8"
+ },
+ {
+  "name": "VPI TV Venezuela",
+  "group": "Int. América",
+  "logo": "https://graph.facebook.com/vpitv/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCVFiIRuxJ2GmJLUkHmlmj4w"
+ },
+ {
+  "name": "WB Kids Latino",
+  "group": "Infantiles",
+  "logo": "https://yt3.ggpht.com/7p5v3VOAMjFKxxtcSri6Dz77EMz17GEmdpTtMJA_zYNgpLeGK8MrdUZmt4hoRPvXJEGwlyU0=s200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCtW5GPO_DZon6zVAuinvwxA"
+ },
+ {
+  "name": "World Table Tennis",
+  "group": "Deportivos Int.",
+  "logo": "https://graph.facebook.com/WTT/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UC9ckyA_A3MfXUa0ttxMoIZw"
+ },
+ {
+  "name": "X Games",
+  "group": "Deportivos Int.",
+  "logo": "https://graph.facebook.com/XGames/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCxFt75OIIvoN4AaL7lJxtTg"
+ },
+ {
+  "name": "Écija Comarca TV",
+  "group": "Andalucía",
+  "logo": "https://graph.facebook.com/ecijacomarcatelevision/picture?width=200&height=200",
+  "id": "",
+  "tipo": "youtube",
+  "url": "UCXwvKOSEF5TK1Y8TMq1pzNA"
+ }
+]
